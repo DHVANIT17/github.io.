@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhvanit Parmar - Interactive Resume</title>
+<meta name="claude:search" content="Interactive online resume of Dhvanit Parmar, a B.Tech Information Technology student in Ahmedabad looking for an internship. Click skills to filter experience and projects, and switch the chart between product category, gender and top locations from his shopping trend analysis. Also known as a portfolio or CV page.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f4f6f9;--surface:#ffffff;--ink:#16212c;--muted:#566574;--line:#d8dee6;--accent:#0b6b8a;--accent-ink:#ffffff;--hi:#d98e04;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1319;--surface:#161d25;--ink:#e8edf2;--muted:#93a1ae;--line:#2a3541;--accent:#4cb8d6;--accent-ink:#06222c;--hi:#f0b429;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1319;--surface:#161d25;--ink:#e8edf2;--muted:#93a1ae;--line:#2a3541;--accent:#4cb8d6;--accent-ink:#06222c;--hi:#f0b429;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+h1,h2,h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:700;line-height:1.2;margin:0}
+h1{font-size:clamp(2rem,6vw,2.8rem);letter-spacing:-.01em}
+h2{font-size:1.35rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem}
+p{margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px;border-radius:4px}
+.lead{color:var(--muted);margin-top:10px;max-width:60ch}
+.contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.btn,.chip,.seg button,.more{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;text-decoration:none;display:inline-block}
+.btn:hover,.chip:hover,.seg button:hover,.more:hover{border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.hint{color:var(--muted);font-size:.9rem;margin-top:10px;min-height:1.4em}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:12px;transition:opacity .2s}
+.item.dim{opacity:.3}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.meta{color:var(--muted);font-size:.9rem}
+.item ul{margin:10px 0 0;padding-left:20px}
+.item li{margin:4px 0}
+.item li.extra[hidden]{display:none}
+.more{margin-top:10px;padding:4px 12px;font-size:.9rem}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chart{margin-top:6px}
+.row{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:7px 0;font-size:.92rem}
+.track{background:var(--bg);border-radius:6px;height:26px;position:relative;overflow:hidden}
+.bar{height:100%;background:var(--accent);border-radius:6px;transition:width .35s ease;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:var(--accent-ink);font-size:.82rem;white-space:nowrap}
+.row.top .bar{background:var(--hi);color:#1a1200}
+.note{color:var(--muted);font-size:.9rem;margin-top:10px}
+.edu p+p{margin-top:8px}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+@media (max-width:520px){.row{grid-template-columns:84px 1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.chips,.seg,.hint,.more,.contact{display:none}.item.dim{opacity:1}body{background:#fff;color:#000}.item li.extra[hidden]{display:list-item}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Dhvanit Parmar</h1>
+  <p class="lead">B.Tech Information Technology student in Ahmedabad with hands-on experience in Python data analysis and Java + MySQL application development. Seeking an internship to apply these skills on real-world projects.</p>
+  <div class="contact">
+    <a class="btn" href="mailto:dhvanitparmar075@gmail.com">dhvanitparmar075@gmail.com</a>
+    <a class="btn" href="tel:+917016834015">+91 7016834015</a>
+    <a class="btn" href="https://github.com/DHVANIT17">GitHub</a>
+  </div>
+</header>
+
+<h2>Skills</h2>
+<p class="note" style="margin-top:0">Select a skill to highlight the work that uses it.</p>
+<div class="chips" id="chips"></div>
+<p class="hint" id="hint" aria-live="polite"></p>
+
+<h2>Work experience</h2>
+<article class="item" data-skills="python pandas matplotlib seaborn eda">
+  <div class="head"><h3>Data Analytics Intern, IBM (Virtual)</h3><span class="meta">Jun 2024 - Aug 2024</span></div>
+  <ul>
+    <li>Completed IBM’s virtual Data Analytics internship, delivering an end-to-end customer shopping analysis in Python using Pandas, Matplotlib and Seaborn.</li>
+    <li>Applied data cleaning, exploratory data analysis (EDA) and visualization to uncover purchasing patterns across 3,900 customer records.</li>
+  </ul>
+</article>
+
+<h2>Projects</h2>
+<article class="item" data-skills="python pandas matplotlib seaborn eda">
+  <div class="head"><h3>Shopping Trend Analysis</h3><a class="meta" href="https://github.com/DHVANIT17/IBM_Project">GitHub</a></div>
+  <p class="meta">Python, Pandas, Matplotlib, Seaborn</p>
+  <ul>
+    <li>Analyzed 3,900 customer records with 22 attributes, cleaned to 3,843 using Pandas.</li>
+    <li>Found that Clothing drove about 45% of the $229.6K total purchase amount ($103K), ahead of Accessories ($73K).</li>
+    <li class="extra" hidden>Found that male customers accounted for about 67% of spend ($155K vs $75K).</li>
+    <li class="extra" hidden>Ranked the top 10 locations by purchase amount (led by Montana at $5,784) and found an average review rating of 3.75.</li>
+    <li class="extra" hidden>Presented the findings in 11 Matplotlib and Seaborn charts.</li>
+  </ul>
+  <button class="more" type="button" aria-expanded="false">Show all details</button>
+
+  <div class="chart-wrap" style="margin-top:16px">
+    <h3>Explore the findings</h3>
+    <div class="seg" role="group" aria-label="Chart view">
+      <button type="button" data-view="category" aria-pressed="true">Spend by category</button>
+      <button type="button" data-view="gender" aria-pressed="false">Spend by gender</button>
+      <button type="button" data-view="location" aria-pressed="false">Top 10 locations</button>
+    </div>
+    <div class="chart" id="chart" aria-live="polite"></div>
+    <p class="note" id="chartNote"></p>
+  </div>
+</article>
+
+<article class="item" data-skills="java mysql sql jdbc swing">
+  <div class="head"><h3>Bank Management System</h3><a class="meta" href="https://github.com/DHVANIT17/AJP-Project">GitHub</a></div>
+  <p class="meta">Java (Swing/AWT), MySQL, JDBC | Dec 2024 - Present</p>
+  <ul>
+    <li>Built a desktop ATM and banking system in Java Swing/AWT and MySQL (via JDBC), covering account opening, card and PIN issue, login and six ATM functions.</li>
+    <li>Implemented a three-page sign-up with four account types and optional services, generating the card number and PIN used to log in.</li>
+    <li class="extra" hidden>Built six ATM features: deposit, cash withdrawal, fast cash, balance enquiry, PIN change and mini-statement.</li>
+    <li class="extra" hidden>Calculated balances from stored transaction history and blocked withdrawals that exceed the available balance.</li>
+  </ul>
+  <button class="more" type="button" aria-expanded="false">Show all details</button>
+</article>
+
+<h2>Education</h2>
+<div class="item edu">
+  <div class="head"><h3>B.Tech, Information Technology</h3><span class="meta">2024 - 2028 (Pursuing)</span></div>
+  <p class="meta">Indus University, Ahmedabad</p>
+</div>
+<div class="item edu">
+  <div class="head"><h3>Diploma in Information Technology</h3><span class="meta">2022 - 2025</span></div>
+  <p class="meta">Government Polytechnic, Ahmedabad | CGPA: 7.10/10</p>
+</div>
+
+<footer>
+  <button class="btn" id="theme" type="button">Switch theme</button>
+</footer>
+</main>
+
+<script>
+(function(){
+  var SKILLS=[["python","Python"],["java","Java"],["sql","SQL"],["mysql","MySQL"],["pandas","Pandas"],["matplotlib","Matplotlib"],["seaborn","Seaborn"],["eda","EDA"],["jdbc","JDBC"],["swing","Swing/AWT"]];
+  var active={},chips=document.getElementById("chips"),hint=document.getElementById("hint");
+  var items=[].slice.call(document.querySelectorAll(".item[data-skills]"));
+  function apply(){
+    var keys=Object.keys(active).filter(function(k){return active[k]});
+    items.forEach(function(it){
+      var s=it.getAttribute("data-skills").split(" ");
+      var match=keys.some(function(k){return s.indexOf(k)>-1});
+      it.classList.toggle("dim",keys.length>0&&!match);
+    });
+    var n=items.filter(function(it){return !it.classList.contains("dim")}).length;
+    hint.textContent=keys.length?(n+" of "+items.length+" entries use "+keys.map(function(k){return SKILLS.filter(function(x){return x[0]===k})[0][1]}).join(" or ")+"."):"";
+  }
+  SKILLS.forEach(function(s){
+    var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=s[1];b.setAttribute("aria-pressed","false");
+    b.addEventListener("click",function(){active[s[0]]=!active[s[0]];b.setAttribute("aria-pressed",String(!!active[s[0]]));apply()});
+    chips.appendChild(b);
+  });
+
+  [].slice.call(document.querySelectorAll(".more")).forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var open=btn.getAttribute("aria-expanded")==="true";
+      [].slice.call(btn.parentNode.querySelectorAll("li.extra")).forEach(function(li){li.hidden=open});
+      btn.setAttribute("aria-expanded",String(!open));
+      btn.textContent=open?"Show all details":"Show fewer details";
+    });
+  });
+
+  var DATA={
+    category:{rows:[["Clothing",103015],["Accessories",72943],["Footwear",35376],["Outerwear",18294]],pct:true,note:"Clothing drove about 45% of the $229.6K total purchase amount."},
+    gender:{rows:[["Male",154822],["Female",74806]],pct:true,note:"Male customers accounted for about 67% of spend."},
+    location:{rows:[["Montana",5784],["Illinois",5617],["California",5605],["Idaho",5497],["Nevada",5454],["Nebraska",5172],["New York",5043],["Alabama",5043],["West Virginia",5033],["North Dakota",4966]],pct:false,note:"Montana led the top 10 locations by total purchase amount."}
+  };
+  var chart=document.getElementById("chart"),note=document.getElementById("chartNote");
+  var segs=[].slice.call(document.querySelectorAll(".seg button"));
+  function money(n){return "$"+n.toLocaleString("en-US")}
+  function draw(view){
+    var d=DATA[view],max=d.rows[0][1],total=d.rows.reduce(function(a,r){return a+r[1]},0);
+    chart.innerHTML="";
+    d.rows.forEach(function(r,i){
+      var row=document.createElement("div");row.className="row"+(i===0?" top":"");
+      var lab=document.createElement("span");lab.textContent=r[0];
+      var tr=document.createElement("div");tr.className="track";
+      var bar=document.createElement("div");bar.className="bar";bar.style.width="0%";
+      bar.textContent=money(r[1])+(d.pct?" ("+Math.round(r[1]/total*100)+"%)":"");
+      tr.appendChild(bar);row.appendChild(lab);row.appendChild(tr);chart.appendChild(row);
+      setTimeout(function(){bar.style.width=Math.max(r[1]/max*100,22)+"%"},20);
+    });
+    note.textContent=d.note;
+    segs.forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-view")===view))});
+  }
+  segs.forEach(function(b){b.addEventListener("click",function(){draw(b.getAttribute("data-view"))})});
+  draw("category");
+
+  var root=document.documentElement,tb=document.getElementById("theme");
+  tb.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.setAttribute("data-theme",dark?"light":"dark");
+  });
+})();
+</script>
+</body>
+</html>
